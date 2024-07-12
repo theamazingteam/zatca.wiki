@@ -3,7 +3,7 @@ Welcome to the zatca wiki!
 
 These docs are mostly complete, they cover the most basic cases of invoices. The goal of this SDK is to help you build e-invoices but you need to understand the underlying XML elements and how to tweak them according to your business needs.
 
-**Getting Started**
+## Getting Started
 
 1. [Generate a Private Key](https://github.com/obahareth/zatca/wiki/Generating-a-Private-Key)
 2. [Generate a CSR and Compliance Certificate](https://github.com/obahareth/zatca/wiki/Generating-a-CSR) (this gives you credentials from ZATCA to run compliance checks)
@@ -14,11 +14,11 @@ These docs are mostly complete, they cover the most basic cases of invoices. The
 7. [Clear Standard Invoice](https://github.com/obahareth/zatca/wiki/Clearing-an-Invoice) (This is signing from ZATCA's side and reporting, only for Standard invoices)
 8. [Render the QR Code](https://github.com/obahareth/zatca/wiki/Rendering-a-QR-Code)(to show it in your app/website)
 
-**Other Actions**
+## Other Actions
 
 1. TODO: Renew the Certificate
 
-**Invoice Codes**
+## Invoice Codes
 
 Invoices have quite a few codes, some that behave like masks.
 
