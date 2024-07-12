@@ -6,7 +6,7 @@ Before we can start using ZATCA's API, we need to create a certificate. To creat
 
 We will fill the CSR with our organization's info and send it to ZATCA's API. ZATCA will then give us back credentials with which we'll make another API request which will give us our certificate.
 
-### 1- Get an OTP from [Fatoora Portal](https://fatoora.zatca.gov.sa/)
+## 1- Get an OTP from [Fatoora Portal](https://fatoora.zatca.gov.sa/)
 
 1. Login to [Fatoora Portal](https://fatoora.zatca.gov.sa/)
 2. Click Renew Existing Cryptographic Stamp Identifier (CSID)
@@ -17,7 +17,7 @@ We will fill the CSR with our organization's info and send it to ZATCA's API. ZA
 
 NOTE: These instructions are for the production environment, if you would like to use the simulation environment, please click "Fatoora Simulation Portal-Try it out" after logging in to Fatoora Portal and follow the steps from step 2.
 
-### 2- Generate a CSR
+## 2- Generate a CSR
 
 Note: Please see instructions on how to [generate a private key](https://github.com/obahareth/zatca/wiki/Generating-a-Private-Key)
 
@@ -64,7 +64,7 @@ csr = generator.generate
 csr_base64 = Base64.strict_encode64(csr)
 ```
 
-### 3- Send the CSR to ZATCA to get Credentials from them
+## 3- Send the CSR to ZATCA to get Credentials from them
 
 ```
 # Construct an unauthenticated API client, this is the only endpoint that is unauthenticated.
@@ -95,7 +95,7 @@ You need to securely store `binarySecurityToken` and `secret`. In future requ
 > The CSR specification required to perform the Compliance API call is covered in section 4.3 of the Developer Portal user manual.
 > 
 
-### 4- Going Through the Onboarding Process
+## 4- Going Through the Onboarding Process
 
 With this certificate you now have to go through the onboarding process where you must [check the compliance](https://github.com/obahareth/zatca/wiki/Checking-the-Compliance-of-an-Invoice) of invoices, credit notes, and debit notes to be able to [generate a production CSID](https://github.com/obahareth/zatca/wiki/Issuing-a-Production-CSID).
 
